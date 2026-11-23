@@ -106,11 +106,13 @@
     .text-link { font-size: 14px; font-weight: 600; color: #c9d4e2; border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 2px; }
     .text-link:hover { color: #fff; border-color: #fff; }
     .feature.alt .text-link { color: var(--blue); border-color: rgba(15,82,186,.4); }
+    .media-stack { display: grid; gap: 18px; }
     .feature-media { margin: 0; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 24px 60px rgba(0,0,0,.3); }
     .feature.alt .feature-media { border-color: var(--line); box-shadow: 0 24px 60px rgba(17,24,39,.14); }
     .feature-media video { display: block; width: 100%; background: #000; }
     .feature-media figcaption { padding: 12px 18px; font-size: 13px; color: #a9b6c6; background: #0b1220; display: flex; justify-content: space-between; gap: 12px; }
     .feature-media figcaption b { color: #fff; font-weight: 600; }
+    .feature-media figcaption b em { font-style: normal; color: var(--gold); margin-right: 8px; }
 
     /* ---------- 스터디 자료: 줄 목록 ---------- */
     .study { background: #fff; padding-block: 84px; }
@@ -260,12 +262,20 @@
             <a class="text-link" href="#study">See related study materials ↓</a>
           </div>
         </div>
-        <figure class="feature-media">
-          <video class="demo-video" controls autoplay muted loop playsinline preload="auto" style="aspect-ratio: 1884 / 848;" aria-label="AMR 기반 CFD remeshing 에이전트 데모 영상">
-            <source src="public/demos/amr-remeshing-agent.mp4" type="video/mp4">
-          </video>
-          <figcaption><b>Demo recording</b><span>3 input-mesh levels · agent cycles · Cp vs experiment</span></figcaption>
-        </figure>
+        <div class="media-stack">
+          <figure class="feature-media">
+            <video class="demo-video" controls autoplay muted loop playsinline preload="auto" poster="public/demos/amr-agent-board-poster.jpg" style="aspect-ratio: 1600 / 726;" aria-label="AMR remeshing 에이전트 데모 1 · 세 수준의 격자, 유동장, 압력 분포와 AMR 사이클">
+              <source src="public/demos/amr-agent-board.mp4" type="video/mp4">
+            </video>
+            <figcaption><b><em>01</em>Agent cycles</b><span>3 input-mesh levels · mesh / flow field / Cp vs experiment · stops when converged</span></figcaption>
+          </figure>
+          <figure class="feature-media">
+            <video class="demo-video" controls autoplay muted loop playsinline preload="auto" poster="public/demos/amr-agent-3d-poster.jpg" style="aspect-ratio: 1600 / 750;" aria-label="AMR remeshing 에이전트 데모 2 · 회차별 3D 날개 표면 격자">
+              <source src="public/demos/amr-agent-3d.mp4" type="video/mp4">
+            </video>
+            <figcaption><b><em>02</em>3D wing surface mesh</b><span>ONERA M6 · Level 1 · 2 · 3 side by side, cycle by cycle</span></figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
