@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="정승한 · IDEA LAB (Hanyang University ERICA) — AMR-based CFD remeshing agent, engineering design automation">
-  <title>정승한 | IDEA LAB Researcher</title>
+  <meta name="description" content="정승한 (Seung Han Jung) · Hanyang University ERICA, Mechanical Engineering — AMR-based CFD remeshing agent, engineering design automation">
+  <title>정승한 | Seung Han Jung</title>
   <link rel="icon" href="public/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,9 @@
     /* ---------- 헤더: 검정 바 ---------- */
     .site-header { position: sticky; top: 0; z-index: 30; background: var(--black); color: #fff; border-bottom: 1px solid rgba(255,255,255,.08); }
     .site-header .shell { height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .wordmark img { display: block; height: 44px; width: auto; }
+    .wordmark { display: flex; align-items: baseline; gap: 12px; color: #fff; white-space: nowrap; }
+    .wordmark strong { font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+    .wordmark span { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #9aa3b2; }
     .site-nav { display: flex; align-items: center; }
     .site-nav a { position: relative; padding: 8px 20px; font-size: 15px; font-weight: 700; color: #d6dbe3; letter-spacing: -.01em; transition: color .2s; }
     .site-nav a + a::before { content: ""; position: absolute; left: 0; top: 50%; width: 1px; height: 16px; background: rgba(255,255,255,.22); transform: translateY(-50%); }
@@ -150,7 +152,8 @@
     footer { background: var(--black); color: #cdd3dc; padding-block: 44px; }
     footer .shell { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-size: 14px; }
     footer .brand { display: flex; align-items: center; gap: 16px; }
-    footer .brand img { height: 30px; width: auto; opacity: .9; }
+    footer .brand { color: #fff; font-size: 18px; font-weight: 800; letter-spacing: -.01em; }
+    footer .brand span { color: #8a94a3; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
     footer a { color: #fff; font-weight: 600; }
     footer .copy { display: grid; gap: 4px; text-align: right; }
     footer .copy small { color: #8a94a3; font-size: 12px; }
@@ -168,7 +171,8 @@
     @media (max-width: 760px) {
       :root { --shell: calc(100% - 36px); }
       .site-header .shell { height: 70px; }
-      .wordmark img { height: 34px; }
+      .wordmark strong { font-size: 19px; }
+      .wordmark span { display: none; }
       .site-nav a { padding: 6px 10px; font-size: 13px; }
       .hero { height: auto; min-height: 0; max-height: none; }
       .hero::after { display: none; }
@@ -186,7 +190,7 @@
   <header class="site-header">
     <div class="shell">
       <a class="wordmark" href="#top" aria-label="홈으로">
-        <img src="public/idea-lab-logo-white.png" alt="Hanyang University · Intelligent Design for Engineering Applications Lab">
+        <strong>정승한</strong><span>Seung Han Jung</span>
       </a>
       <nav class="site-nav" aria-label="주요 메뉴">
         <a href="#top" class="is-active" data-nav="top">Home</a>
@@ -213,7 +217,7 @@
       </script>
       <div class="shell">
         <div class="hero-copy">
-          <p class="hero-role">Researcher · IDEA Lab</p>
+          <p class="hero-role">Researcher · Hanyang University ERICA</p>
           <h1>정승한</h1>
           <p class="hero-en">Seung Han Jung</p>
           <p class="hero-lead">CFD 격자를 스스로 다듬는 <strong>AMR remeshing 에이전트</strong>와 <strong>공학 설계 자동화</strong>를 연구합니다.</p>
@@ -304,15 +308,15 @@
       <div class="shell">
         <div class="study-head">
           <div><p class="section-number">Study archive</p><h2>Study Materials</h2></div>
-          <p>IDEA LAB 스터디 자료 · 누르면 PDF가 새 창에서 열립니다</p>
+          <p>스터디 자료 · 누르면 PDF가 새 창에서 열립니다</p>
         </div>
         <ul class="study-list">
-          <li><a href="study/IDEA%20LAB%20PPT_Chapter3_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 3</span><strong>Core Machine Learning Algorithms</strong><span class="desc">IDEA LAB · Chapter 3</span><em>PDF ↗</em></a></li>
-          <li><a href="study/IDEA%20LAB%20PPT_Chapter4_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 4</span><strong>Deep Learning Algorithms</strong><span class="desc">IDEA LAB · Chapter 4</span><em>PDF ↗</em></a></li>
-          <li><a href="study/IDEA%20LAB%20PPT_Chapter5_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 5</span><strong>Convolutional Neural Networks</strong><span class="desc">IDEA LAB · Chapter 5</span><em>PDF ↗</em></a></li>
-          <li><a href="study/IDEA%20LAB%20PPT_Chapter7_RNN_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 7</span><strong>Recurrent Neural Networks</strong><span class="desc">IDEA LAB · Chapter 7</span><em>PDF ↗</em></a></li>
-          <li><a href="study/IDEA%20LAB%20PPT_Chapter8_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 8</span><strong>Performance Optimization</strong><span class="desc">IDEA LAB · Chapter 8</span><em>PDF ↗</em></a></li>
-          <li><a href="study/IDEA%20LAB%20PPT_PCA_MLE_Study.pdf" target="_blank" rel="noopener"><span class="tag">Statistics</span><strong>PCA &amp; MLE</strong><span class="desc">IDEA LAB · Statistical Learning</span><em>PDF ↗</em></a></li>
+          <li><a href="study/Chapter3_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 3</span><strong>Core Machine Learning Algorithms</strong><span class="desc">Study · Chapter 3</span><em>PDF ↗</em></a></li>
+          <li><a href="study/Chapter4_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 4</span><strong>Deep Learning Algorithms</strong><span class="desc">Study · Chapter 4</span><em>PDF ↗</em></a></li>
+          <li><a href="study/Chapter5_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 5</span><strong>Convolutional Neural Networks</strong><span class="desc">Study · Chapter 5</span><em>PDF ↗</em></a></li>
+          <li><a href="study/Chapter7_RNN_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 7</span><strong>Recurrent Neural Networks</strong><span class="desc">Study · Chapter 7</span><em>PDF ↗</em></a></li>
+          <li><a href="study/Chapter8_Study.pdf" target="_blank" rel="noopener"><span class="tag">Chapter 8</span><strong>Performance Optimization</strong><span class="desc">Study · Chapter 8</span><em>PDF ↗</em></a></li>
+          <li><a href="study/PCA_MLE_Study.pdf" target="_blank" rel="noopener"><span class="tag">Statistics</span><strong>PCA &amp; MLE</strong><span class="desc">Study · Statistical Learning</span><em>PDF ↗</em></a></li>
         </ul>
       </div>
     </section>
@@ -327,7 +331,7 @@
         <div>
           <p class="section-number">About me</p>
           <h2>Building intelligent<br>systems for engineers.</h2>
-          <p class="body">안녕하세요, IDEA LAB 연구자 정승한입니다. 사람을 이해하고 신뢰를 얻는 지능형 시스템과 공학 설계 자동화를 연구합니다. 현재는 LLM 에이전트가 CFD 격자를 스스로 다듬어 가는 AMR remeshing 과, 에이전트 기반 메시 생성 자동화를 다루고 있습니다.</p>
+          <p class="body">안녕하세요, 정승한입니다. 사람을 이해하고 신뢰를 얻는 지능형 시스템과 공학 설계 자동화를 연구합니다. 현재는 LLM 에이전트가 CFD 격자를 스스로 다듬어 가는 AMR remeshing 과, 에이전트 기반 메시 생성 자동화를 다루고 있습니다.</p>
           <ul class="affil">
             <li><span>University</span><strong>Hanyang University ERICA</strong></li>
             <li><span>Department</span><strong>Mechanical Engineering</strong></li>
@@ -340,10 +344,10 @@
 
   <footer id="contact">
     <div class="shell">
-      <div class="brand"><img src="public/idea-lab-logo-white.png" alt="IDEA Lab · Hanyang University"></div>
+      <div class="brand">정승한 <span>Seung Han Jung</span></div>
       <div class="copy">
-        <span>© 2026 IDEA LAB, Hanyang University ERICA. All rights reserved.</span>
-        <small>Seung Han Jung · <a href="mailto:jshan0407@hanyang.ac.kr">jshan0407@hanyang.ac.kr</a></small>
+        <span>© 2026 Seung Han Jung. All rights reserved.</span>
+        <small>Hanyang University ERICA · Mechanical Engineering · <a href="mailto:jshan0407@hanyang.ac.kr">jshan0407@hanyang.ac.kr</a></small>
       </div>
     </div>
   </footer>

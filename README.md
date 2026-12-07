@@ -1,24 +1,24 @@
-# 정승한 | IDEA LAB Researcher
+# 정승한 | Seung Han Jung
 
-IDEA LAB 연구 포트폴리오 사이트입니다. AI 에이전트를 활용한 CFD 격자 연구 데모와 스터디 자료를 공개합니다.
+정승한의 연구 포트폴리오 사이트입니다. AI 에이전트를 활용한 CFD 격자 연구 데모와 스터디 자료를 공개합니다.
 
 **https://seunghanjung.github.io/**
 
 ## 구성 (2026-11-09 개편, junseokchoi-hyu.github.io 와 같은 결)
 
 - `index.html` — 사이트 전체 (스타일·스크립트 인라인, 빌드 불필요). 글꼴은 Google Fonts 의 Noto Sans KR.
-  1. 검정 헤더 (흰 IDEA LAB 로고 + Home | Demo | Study | About me, 보고 있는 섹션에 밑줄)
+  1. 검정 헤더 (텍스트 워드마크 "정승한 Seung Han Jung" + Home | Demo | Study | About me, 보고 있는 섹션에 밑줄)
   2. 첫 화면: **배경 영상** `public/demos/mesh_gen_hero_1080p.mp4` (1920×1080 CRF 17 원본, 47 MB — 사용자 선택) 이 기본이고, 화면 폭 900 px 미만·데이터 절약 모드에서는 인라인 스크립트가 `mesh_gen_hero_720p.mp4` (7.6 MB) 로 바꿈. 내용: ONERA M6 위에 격자 생성 → AMR refine → 표면 Cp → 충격파, 46 s, 흰 바탕, 투명도 없이 100 %. 위에 이름·소개·버튼, 왼쪽은 흰 그라데이션으로 글자 가독성 확보. 포스터 `mesh_gen_hero_poster.jpg`
   3. 파이프라인 띠: 배경 영상의 현재 시각에 맞춰 01 Initial mesh / 02 AMR refinement / 03 Surface Cp / 04 Shock wave 가 켜짐 (`timeupdate`)
   4. 관심 분야 한 줄 (AI Engineering · CFD · Aerodynamic Design)
-  5. Research 01 (남색): AMR-based CFD Remeshing Agent — 녹화 영상 두 편을 세로로 쌓음 (`.media-stack`): 01 `public/demos/amr-agent-board.mp4` (세 수준 사이클 보드, 27 s) · 02 `public/demos/amr-agent-3d.mp4` (3D 날개 표면 격자, 19 s). 원본은 `C:\Users\user\Document\ezCam\AMR agent 최종1·2.mp4` (ezCam 녹화, 1886 px) 를 ffmpeg 로 1600 px·무음·CRF 23 으로 줄인 것 (4.6 MB · 2.0 MB, 포스터 jpg 동봉). 파란 알약 버튼 → https://seunghanjung.github.io/amr-remeshing-agent-demo/ . 11/23 교체 (이전 `amr-remeshing-agent.mp4` 삭제)
+  5. Research 01 (남색): AMR-based CFD Remeshing Agent — 녹화 영상 두 편을 세로로 쌓음 (`.media-stack`): 01 `public/demos/amr-agent-board.mp4` (세 수준 사이클 보드, 27 s) · 02 `public/demos/amr-agent-3d.mp4` (3D 날개 표면 격자, 19 s). 원본은 `C:\Users\user\Document\ezCam\AMR agent 최종1·2.mp4` (ezCam 녹화, 1886 px) 를 ffmpeg 로 1600 px·무음·CRF 23 으로 줄인 것 (4.6 MB · 2.0 MB, 포스터 jpg 동봉). 보드 영상·포스터 왼쪽 위의 연구실 로고는 12/07 ffmpeg `drawbox` (0,0,238×43, #F0F6F9) 로 가림. 파란 알약 버튼 → https://seunghanjung.github.io/amr-remeshing-agent-demo/ . 11/23 교체 (이전 `amr-remeshing-agent.mp4` 삭제)
   6. Research 02 (연회색): SALOME Meshing Agent — `public/demos/salome-meshing-agent.mp4`
   7. Study Materials: 줄 목록 6건 (`study/*.pdf`, 새 창)
   8. About me: 사진 카드 + 소속·이메일
-  9. 검정 푸터
-- `public/idea-lab-logo-white.png` — 한양대 마크 + IDEA LAB 흰 로고 (헤더·푸터). 이전 색 로고 `idea-lab-logo.png`, `hanyang-logo.png` 는 남겨 둠
+  9. 검정 푸터 (이름 + 저작권·이메일)
+
+2026-12-07: IDEA LAB 소속 표기 전부 제거 (로고 이미지, 문구, `index.prev.html`, `og.png` 삭제).
 - `public/seunghan-jung.jpg` — 프로필 사진 (900×1200)
-- `index.prev.html` — 개편 전 페이지 백업 (아이보리 바탕, 사진 히어로)
 
 ## 영상 규칙
 

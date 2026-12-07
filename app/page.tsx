@@ -35,7 +35,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Go to homepage">
-          <strong>IDEA LAB</strong>
+          <strong>SEUNG HAN JUNG</strong>
           <span>RESEARCHER</span>
         </a>
         <nav aria-label="Primary navigation">
@@ -51,13 +51,13 @@ export default function Home() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow"><span /> IDEA LAB · Research Portfolio</p>
+          <p className="eyebrow"><span /> Research Portfolio</p>
           <h1>
             Building intelligent<br />
             <em>systems for people.</em>
           </h1>
           <p className="hero-intro">
-            Hi, I&apos;m <strong>Seung han Jung</strong>, an IDEA LAB researcher exploring how to build
+            Hi, I&apos;m <strong>Seung han Jung</strong>, a researcher exploring how to build
             intelligent systems that understand people and earn their trust.
           </p>
           <div className="hero-actions">
@@ -196,7 +196,7 @@ export default function Home() {
           <h2>Let&apos;s make something<br /><em>meaningful.</em></h2>
         </div>
         <a className="footer-mail" href="mailto:hello@example.com">hello@example.com <span>↗</span></a>
-        <div className="footer-bottom"><span>© 2026 SEUNG HAN JUNG</span><span>IDEA LAB · SEOUL, SOUTH KOREA</span><a href="#top">BACK TO TOP ↑</a></div>
+        <div className="footer-bottom"><span>© 2026 SEUNG HAN JUNG</span><span>SEOUL, SOUTH KOREA</span><a href="#top">BACK TO TOP ↑</a></div>
       </footer>
     </main>
   );
