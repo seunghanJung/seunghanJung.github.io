@@ -13,6 +13,7 @@
   4. 관심 분야 한 줄 (AI Engineering · CFD · Aerodynamic Design)
   5. Research 01 (남색): AMR-based CFD Remeshing Agent — 녹화 영상 두 편을 세로로 쌓음 (`.media-stack`): 01 `public/demos/amr-agent-board.mp4` (세 수준 사이클 보드, 27 s) · 02 `public/demos/amr-agent-3d.mp4` (3D 날개 표면 격자, 19 s). 원본은 `C:\Users\user\Document\ezCam\AMR agent 최종1·2.mp4` (ezCam 녹화, 1886 px) 를 ffmpeg 로 1600 px·무음·CRF 23 으로 줄인 것 (4.6 MB · 2.0 MB, 포스터 jpg 동봉). 보드 영상·포스터 왼쪽 위의 연구실 로고는 12/07 ffmpeg `drawbox` (0,0,238×43, #F0F6F9) 로 가림. 파란 알약 버튼 → https://seunghanjung.github.io/amr-remeshing-agent-demo/ . 11/23 교체 (이전 `amr-remeshing-agent.mp4` 삭제)
   6. Research 02 (연회색): SALOME Meshing Agent — `public/demos/salome-meshing-agent.mp4`
+  6-1. Talks (`#talks`, 메뉴 Talks): 학회 발표 카드. KSME 2026 구두발표 `talks/2026_KSME_CFD_Meshing_Agent.pdf` (게시용 원본 그대로, 6.1 MB) + 표지 이미지 `public/talks/2026_ksme_cover.jpg`. Research 01·02 에 "KSME 2026 talk ↓" 링크
   7. Study Materials: 줄 목록 6건 (`study/*.pdf`, 새 창)
   8. About me: 사진 카드 + 소속·이메일
   9. 검정 푸터 (이름 + 저작권·이메일)
